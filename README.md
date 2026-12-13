@@ -1,4 +1,4 @@
-# Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
+# Ex. No. 03   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
 ### DATE: 
 ## AIM: 
@@ -47,8 +47,17 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+### NAME : HARIPRASANTH D
+### REG NO : 
+## Rendered Output
+<img width="1315" height="592" alt="image" src="https://github.com/user-attachments/assets/a7106b1a-3a64-492f-b53e-57c024351626" />
+
+## Fusion 360 
+<img width="1250" height="702" alt="image" src="https://github.com/user-attachments/assets/27e04395-3ea2-49ce-a7e8-9ce306dbb886" />
+
+## Ultimate Cura
+<img width="1256" height="742" alt="image" src="https://github.com/user-attachments/assets/0a01b7f4-52e0-4002-b91d-c781d0be182b" />
+
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
